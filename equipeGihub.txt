@@ -1,0 +1,32 @@
+Étape 1 : Préparer la base de travail: 
+
+git checkout develop : Se placer sur la branche develop qui est celle sur 
+		   laquelle se fait les  intégrations des fonctionnalités, tests locaux
+
+git pull origin develop : On récupère  les dernières modifications qui ont été commitees 
+		  sur gitHub par les autres membres afin de travailler sur la version 
+		la plus recente de notre projet
+
+
+Étape 2 : Créer une branche pour ta tâche
+git checkout -b feature/fonctionnalité  : checkout -b --> crée une nouvelle branche ET se place dessus 
+			       en une seule commande.
+			       feature/fonctionnalité --> nom de la branche, clair et descriptif.
+			       feature/ = convention pour toutes les fonctionnalités.
+			       dashboard = ta tâche précise.
+
+
+Étape 3 : Développer et faire des commits propres
+
+git add → prépare les fichiers modifiés pour le commit.
+git commit -m "Description"
+
+Étape 4 : Synchroniser avec develop avant d’envoyer
+
+git checkout develop → se placer sur la branche develop.
+
+git pull origin develop → récupérer les dernières modifications depuis GitHub et les fusionner dans ton local.
+
+git checkout feature/dashboard → revenir sur ta branche de fonctionnalité.
+
+git merge develop → fusionner les changements récents de develop dans ta branche.		
