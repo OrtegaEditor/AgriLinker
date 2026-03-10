@@ -4,6 +4,8 @@ Django settings for AgriLinker project.
 
 from pathlib import Path
 from datetime import timedelta
+import os
+
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -126,10 +128,10 @@ SIMPLE_JWT = {
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
+        'ENGINE': 'django.contrib.gis.db.backends.postgis',
         'NAME': 'agrilinker_db',
-        'USER': 'marcelin',
-        'PASSWORD': '123456789',
+        'USER': 'postgres',
+        'PASSWORD': '1234567890',
         'HOST': 'localhost',
         'PORT': '5432',
     }
@@ -218,4 +220,25 @@ LEAFLET_CONFIG = {
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'  # ⚠ CORRECTION : évite les warnings Django
 
 
+
+if os.name == 'nt':
+    OSGEO4W_ROOT = r'C:\Users\dell\AppData\Local\Programs\OSGeo4W'
+    bin_path = os.path.join(OSGEO4W_ROOT, 'bin')
+    
+    os.environ['PYTHONUTF8'] = "1"
+    os.environ['PGCLIENTENCODING'] = "utf-8"
+    
+    if os.path.exists(bin_path):
+        os.add_dll_directory(bin_path)
+    
+    os.environ['PATH'] = bin_path + os.path.pathsep + os.environ['PATH']
+    
+    # Vérifiez bien que c'est gdal312.dll et pas 311 ou 310 dans votre dossier !
+    GDAL_LIBRARY_PATH = os.path.join(bin_path, 'gdal312.dll')
+    GEOS_LIBRARY_PATH = os.path.join(bin_path, 'geos_c.dll')
+
+
+
+# Lancer le serveur  de postgresql : pg_ctl.exe start -D "C:\pgsql\data"
+# Logiciel qui permet a postgresql de communiquer avec django :pip install psycopg2
 

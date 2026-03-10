@@ -1,0 +1,82 @@
+2026/03/09 22:34:55 Starting OSGeo4W install, version 2.579
+2026/03/09 22:34:55 using locales .1252
+2026/03/09 22:34:55 io_stream_cygfile: fopen(/etc/setup/setup.rc) failed 2 No such file or directory
+2026/03/09 22:34:55 Current Directory: C:\Users\dell\AppData\Local\Temp
+2026/03/09 22:34:55 Root Directory: C:\Users\dell\AppData\Local\Programs\OSGeo4W
+Could not open Service control manager
+2026/03/09 22:34:55 root: C:\Users\dell\AppData\Local\Programs\OSGeo4W
+2026/03/09 22:34:55 Selected local directory: C:\Users\dell\AppData\Local\Temp
+2026/03/09 22:34:55 Menu name: OSGeo4W
+2026/03/09 22:34:55 net: Preconfig
+Cached mirror list unavailable
+get_url_to_membuf https://download.osgeo.org/osgeo4w/ssl/mirrors.lst
+getUrlToStream https://download.osgeo.org/osgeo4w/ssl/mirrors.lst
+User-Agent: default is "OSGeo4W-Setup/2.579 (Windows NT 6.2.9200;Win64;040c)"
+2026/03/09 22:34:59 site: https://download.osgeo.org/osgeo4w/
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+2026/03/09 22:34:59 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream failed!
+get_url_to_membuf failed!
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+2026/03/09 22:34:59 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream failed!
+get_url_to_membuf failed!
+2026/03/09 22:34:59 mbox note: Unable to get setup.ini from <https://download.osgeo.org/osgeo4w/>
+2026/03/09 22:34:59 unattended_mode is set at mbox: returning default value
+2026/03/09 22:34:59 site: https://download.osgeo.org/osgeo4w/
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+2026/03/09 22:35:00 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream failed!
+get_url_to_membuf failed!
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+2026/03/09 22:35:00 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream failed!
+get_url_to_membuf failed!
+2026/03/09 22:35:00 mbox note: Unable to get setup.ini from <https://download.osgeo.org/osgeo4w/>
+2026/03/09 22:35:00 unattended_mode is set at mbox: returning default value
+2026/03/09 22:35:00 site: https://download.osgeo.org/osgeo4w/
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+2026/03/09 22:35:01 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream failed!
+get_url_to_membuf failed!
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+2026/03/09 22:35:01 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream failed!
+get_url_to_membuf failed!
+2026/03/09 22:35:01 mbox note: Unable to get setup.ini from <https://download.osgeo.org/osgeo4w/>
+2026/03/09 22:35:01 unattended_mode is set at mbox: returning default value
+2026/03/09 22:35:01 site: https://download.osgeo.org/osgeo4w/
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+2026/03/09 22:35:01 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream failed!
+get_url_to_membuf failed!
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+2026/03/09 22:35:02 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream failed!
+get_url_to_membuf failed!
+2026/03/09 22:35:02 mbox note: Unable to get setup.ini from <https://download.osgeo.org/osgeo4w/>
+2026/03/09 22:35:02 unattended_mode is set at mbox: returning default value
+2026/03/09 22:35:02 site: https://download.osgeo.org/osgeo4w/
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+2026/03/09 22:35:02 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini.bz2
+getUrlToStream failed!
+get_url_to_membuf failed!
+get_url_to_membuf https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+2026/03/09 22:35:02 HTTP status 404 fetching https://download.osgeo.org/osgeo4w/x86_64/setup.ini
+getUrlToStream failed!
+get_url_to_membuf failed!
+2026/03/09 22:35:02 mbox note: Unable to get setup.ini from <https://download.osgeo.org/osgeo4w/>
+2026/03/09 22:35:02 unattended_mode is set at mbox: returning default value
+2026/03/09 22:35:02 download/verify error in unattended_mode: out of retries
+2026/03/09 22:35:02 note: Installation incomplete.  Check C:\AgriLinkerProject\setup.log.full for details
+2026/03/09 22:35:02 Ending OSGeo4W install
